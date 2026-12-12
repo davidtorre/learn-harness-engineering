@@ -1,9 +1,23 @@
 {
   "name": "learn-harness-engineering",
-  "private": true,
   "version": "0.1.0",
+  "private": true,
   "description": "Course docs for Learn Harness Engineering powered by VitePress.",
+  "homepage": "https://github.com/walkinglabs/learn-harness-engineering#readme",
+  "bugs": {
+    "url": "https://github.com/walkinglabs/learn-harness-engineering/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/walkinglabs/learn-harness-engineering.git"
+  },
   "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "get_anthropic_logo.js",
+  "directories": {
+    "doc": "docs"
+  },
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
@@ -18,6 +32,9 @@
     "pdf:export": "node --import tsx scripts/build-course-pdfs.ts",
     "pdf:build": "npm run docs:build && npm run pdf:export"
   },
+  "dependencies": {
+    "github-slugger": "^2.0.0"
+  },
   "devDependencies": {
     "mermaid": "^11.14.0",
     "pdf-lib": "^1.17.1",
@@ -27,8 +44,5 @@
     "vitepress": "^1.6.4",
     "vitepress-plugin-llms": "^1.13.1",
     "vitepress-plugin-mermaid": "^2.0.17"
-  },
-  "dependencies": {
-    "github-slugger": "^2.0.0"
   }
 }
